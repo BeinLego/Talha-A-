@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talha AI Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="title">
+        <div class="logo">T</div>
+        <div>
+          <h1>Talha AI</h1>
+          <p>Samimi, net, esprili ama dozunda</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="newChatBtn" class="secondary">Yeni sohbet</button>
+        <label class="toggle">
+          <input type="checkbox" id="historyToggle" />
+          <span class="slider"></span>
+          <span class="label-text">Geçmişi kaydet</span>
+        </label>
+      </div>
+    </header>
+
+    <main id="chat" class="chat"></main>
+
+    <footer class="composer">
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Bir şey yaz..."
+        autocomplete="off"
+      />
+      <button id="sendBtn">Gönder</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
